@@ -1,1 +1,1 @@
-https://github.com/ContaoCommunityAlliance/Composer/wiki/FAQ
+[FAQ](https://github.com/ContaoCommunityAlliance/Composer/wiki/FAQ)
