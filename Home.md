@@ -1,1 +1,1 @@
-Welcome to the Composer wiki!
+https://github.com/ContaoCommunityAlliance/Composer/wiki/FAQ
