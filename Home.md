@@ -13,3 +13,7 @@
 ## Pages
 * [FAQ](https://github.com/ContaoCommunityAlliance/Composer/wiki/FAQ)
 * [Objectives](https://github.com/ContaoCommunityAlliance/Composer/wiki/Objectives)
+
+## Philisophy
+* everyone can bring ideas, code, documention...
+* decisions arise in discussions
