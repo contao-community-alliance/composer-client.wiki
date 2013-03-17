@@ -24,7 +24,11 @@ Not yet, planned
 * You to add a composer.json in the root of your module repository
 * You need a [packagist](https://packagist.org/) account
 
-1. Prepare your composer.json and add it to your vcs root ([composer schema definitions](http://getcomposer.org/doc/04-schema.md))
+1. Prepare your composer.json and add it to your vcs root ([composer schema definitions](http://getcomposer.org/doc/04-schema.md)), example at the bottom, contao specific values are under extras contao
+2. Submit package at [packagist](https://packagist.org/packages/submit)
+3. If you have your code at [github](https://github.com) you can add a packagist hook (settings -> service hooks -> packagist), then you don't need to call the update on [packagist](https://packagist.org) manually after you commited code
+
+example composer.json
 ```json
 {
     "name": "dominikzogg/contao-mysqli-socket",
@@ -54,8 +58,3 @@ Not yet, planned
     }
 }
 ```
-
-extras => contao are the contao specific values, we try to explain them in a faq update
-
-2. Submit package at [packagist](https://packagist.org/packages/submit)
-3. If you have your code at [github](https://github.com) you can add a packagist hook (settings -> service hooks -> packagist), then you don't need to call the update on [packagist](https://packagist.org) manually after you commited code
