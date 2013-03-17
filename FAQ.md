@@ -17,3 +17,43 @@ Not yet, planned
 ### Are there any planned objectives?
 
 [Yes](https://github.com/ContaoCommunityAlliance/Composer/wiki/Objectives)
+
+### I am a developer and like to share my module over composer, what i need to do?
+
+* You need a vsc (git,svn,hg) repository available over the internet ([github](https://github.com) prefered, hook to [packagist](https://packagist.org))
+* You to add a composer.json in the root of your module repository
+* You need a [packagist](https://packagist.org/) account
+
+1. Prepare your composer.json and add it to your vcs root
+```json
+{
+    "name": "dominikzogg/contao-mysqli-socket",
+    "type": "contao-module",
+    "description": "add socket support to the mysqli driver in contao lts",
+    "keywords": ["contao", "mysqli"],
+    "license": "LGPLv3",
+    "authors": [
+        {
+            "name": "Dominik Zogg",
+            "email": "dominik.zogg@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=5.2",
+        "contao": "2.11.*"
+    },
+    "autoload": {
+        "classmap": ["src/"]
+    },
+    "extra": {
+        "contao": {
+            "symlinks": {
+                "src/system/drivers/DB_Mysqliwithsocketsupport.php": "system/drivers/DB_Mysqliwithsocketsupport.php"
+            }
+        }
+    }
+}
+```
+
+2. Submit package at [packagist](https://packagist.org/packages/submit)
+3. If you have your code at [github](https://github.com) you can add a packagist hook (settings -> service hooks -> packagist), then you don't need to call the update on [packagist](https://packagist.org) manually after you commited code
