@@ -4,9 +4,9 @@
 
 Until now, we can load libraries/components with composer and their dependencies, but we can't resolve module dependencies. Composer got a nice feature called composer-installer, this are special dependencies get installed first and allows to create specific installers for specific tasks, like installing contao modules. Cause contao modules can bring different folders and files on different places, its not easy to build one.
 
-* something that loads the composer autoloader **done**
-* an own composer-installer for contao modules **done**
-* a gui to manage the modules and libraries/components **done**
+* something that loads the composer autoloader **done [@dominikzogg](https://github.com/dominikzogg)**
+* an own composer-installer for contao modules **done [@tristanlins](https://github.com/tristanlins)**
+* a gui to manage the modules and libraries/components **done [@tristanlins](https://github.com/tristanlins)**
 * a possibility to use composer without allow_url_fopen **inprogress [@dominikzogg](https://github.com/dominikzogg)**
 * a possibility to use composer without phar support **inprogress [@tristanlins](https://github.com/tristanlins)**
 * a way to test this integration (unittesting, testgroup)
