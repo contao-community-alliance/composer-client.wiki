@@ -24,7 +24,7 @@ Not yet, planned
 * You to add a composer.json in the root of your module repository
 * You need a [packagist](https://packagist.org/) account
 
-1. Prepare your composer.json and add it to your vcs root
+1. Prepare your composer.json and add it to your vcs root [(composer schema definitions)](http://getcomposer.org/doc/04-schema.md)
 ```json
 {
     "name": "dominikzogg/contao-mysqli-socket",
