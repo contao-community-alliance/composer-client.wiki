@@ -7,7 +7,6 @@
 * [@tristanlins](https://github.com/tristanlins) (technical lead, coordinate and delegate development)
 
 ### Repository management
-* [@psi-4ward](https://github.com/psi-4ward) (responsible for the repository)
 
 
 ## Pages
