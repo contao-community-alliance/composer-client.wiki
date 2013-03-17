@@ -9,7 +9,8 @@ Until now, we can load libraries/components with composer and their dependencies
 * a gui to manage the modules and libraries/components **done [@tristanlins](https://github.com/tristanlins)**
 * a possibility to use composer without allow_url_fopen **inprogress [@dominikzogg](https://github.com/dominikzogg)**
 * a possibility to use composer without phar support **inprogress [@tristanlins](https://github.com/tristanlins)**
-* a way to test this integration (unittesting, testgroup)
+* a way to test this integration (unittesting, testgroup) **[@dominikzogg](https://github.com/dominikzogg)**
+* faq **inprogress [@dominikzogg](https://github.com/dominikzogg)**
 
 ## medium-term objectives
 
