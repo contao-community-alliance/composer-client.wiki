@@ -12,13 +12,13 @@ Until now, we can load libraries/components with composer and their dependencies
 * a way to test this integration (unittesting, testgroup) **[@dominikzogg](https://github.com/dominikzogg)**
 * faq **[@dominikzogg](https://github.com/dominikzogg)**
 * a module for the extension repository
-* standalone backend to be able to repair defective installations [@tristanlins](https://github.com/tristanlins) [@discordier](https://github.com/discordier)
+* standalone backend to be able to repair defective installations **[@tristanlins](https://github.com/tristanlins) [@discordier](https://github.com/discordier)**
 
 ## medium-term objectives
 
 But there is a problem, whats about all packages installed with the contao extension repository? There is no real solution at the moment (hacking the ER client isn't a good ones ;-)
 
-* find a way to solve dependencies against the extension repository
+* find a way to solve dependencies against the extension repository **[@discordier](https://github.com/discordier)**
 * translatable composer.json within modules
 * add screenshots to composer.json
 
