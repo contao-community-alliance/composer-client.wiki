@@ -8,11 +8,11 @@ Until now, we can load libraries/components with composer and their dependencies
 * an own composer-installer for contao modules **done [@tristanlins](https://github.com/tristanlins)**
 * a gui to manage the modules and libraries/components **done [@tristanlins](https://github.com/tristanlins)**
 * a possibility to use composer without allow_url_fopen **inprogress [@dominikzogg](https://github.com/dominikzogg)**
-* a possibility to use composer without phar support **inprogress [@tristanlins](https://github.com/tristanlins)**
+* a possibility to use composer without phar support **inprogress [@tristanlins](https://github.com/tristanlins) [@discordier](https://github.com/discordier)**
 * a way to test this integration (unittesting, testgroup) **[@dominikzogg](https://github.com/dominikzogg)**
 * faq **[@dominikzogg](https://github.com/dominikzogg)**
 * a module for the extension repository
-* standalone backend to be able to repair defective installations [@tristanlins](https://github.com/tristanlins)
+* standalone backend to be able to repair defective installations [@tristanlins](https://github.com/tristanlins) [@discordier](https://github.com/discordier)
 
 ## medium-term objectives
 
