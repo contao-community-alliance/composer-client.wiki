@@ -64,7 +64,7 @@ example composer.json
 #### Failed to clone http://github.com/ContaoCommunityAlliance/Composer.git via git, https and http protocols, aborting
 
 ```
-cd /path/to/contao/document/root
+cd /path/to/my/project/documentroot
 cd composer/vendor/contao-community-alliance/composer
 git remote add composer git@github.com:ContaoCommunityAlliance/Composer.git
 ```
