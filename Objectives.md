@@ -26,6 +26,6 @@ But there is a problem, whats about all packages installed with the contao exten
 
 We hope we find a way to replace the extension repository
 
-* own repository like packagist
+* own repository like packagist **inprogress [@discordier](https://github.com/discordier)**
 * assessment system
 * download statistics
