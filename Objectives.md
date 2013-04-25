@@ -10,7 +10,7 @@ Until now, we can load libraries/components with composer and their dependencies
 * a possibility to use composer without allow_url_fopen **inprogress [@dominikzogg](https://github.com/dominikzogg)**
 * a possibility to use composer without phar support **inprogress [@tristanlins](https://github.com/tristanlins) [@discordier](https://github.com/discordier)**
 * a way to test this integration (unittesting, testgroup) **[@dominikzogg](https://github.com/dominikzogg)**
-* faq **[@dominikzogg](https://github.com/dominikzogg)**
+* faq **inprogress [@dominikzogg](https://github.com/dominikzogg)**
 * a module for the extension repository
 * standalone backend to be able to repair defective installations **[@tristanlins](https://github.com/tristanlins) [@discordier](https://github.com/discordier)**
 
