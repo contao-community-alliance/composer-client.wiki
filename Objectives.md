@@ -18,7 +18,7 @@ Until now, we can load libraries/components with composer and their dependencies
 
 But there is a problem, whats about all packages installed with the contao extension repository? There is no real solution at the moment (hacking the ER client isn't a good ones ;-)
 
-* find a way to solve dependencies against the extension repository **[@discordier](https://github.com/discordier)**
+* find a way to solve dependencies against the extension repository **done [@discordier](https://github.com/discordier)**
 * translatable composer.json within modules
 * add screenshots to composer.json
 
