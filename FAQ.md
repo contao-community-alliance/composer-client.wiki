@@ -44,7 +44,8 @@ example composer.json
     ],
     "require": {
         "php": ">=5.2",
-        "contao": "2.11.*"
+        "contao": "2.11.*",
+        "contao-community-alliance/composer-installer": "*"
     },
     "autoload": {
         "classmap": ["src/"]
