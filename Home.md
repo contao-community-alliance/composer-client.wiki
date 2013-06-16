@@ -15,7 +15,7 @@
 
 
 ## Meeting summaries
-* [2013-06-16 Commercial Extensions [german]](Meeting-2013-06-16-Commercial-Extensions-[german])
+* [2013-06-16 Commercial Extensions [german]](wiki/Meeting-2013-06-16-Commercial-Extensions-[german])
 
 ## Philisophy
 * everyone can bring ideas, code, documention...
