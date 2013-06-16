@@ -14,6 +14,9 @@
 * [FAQ](https://github.com/ContaoCommunityAlliance/Composer/wiki/FAQ)
 
 
+## Meeting summaries
+* [2013-06-16-Commercial-Extensions-(german)](Meeting-2013-06-16-Commercial-Extensions-german)
+
 ## Philisophy
 * everyone can bring ideas, code, documention...
 * decisions arise in discussions
