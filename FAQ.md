@@ -28,6 +28,8 @@ Not yet, planned
 2. Submit package at [packagist](https://packagist.org/packages/submit)
 3. If you have your code at [github](https://github.com) you can add a packagist hook (settings -> service hooks -> packagist), then you don't need to call the update on [packagist](https://packagist.org) manually after you commited code
 
+[More Information (german)](http://de.contaowiki.org/Composer/Tutorial:_Extension_f%C3%BCr_Composer_fit_machen)
+
 example composer.json
 ```json
 {
