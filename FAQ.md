@@ -12,7 +12,7 @@ ln -s ../../composer/vendor/contao-community-alliance/composer/src/system/module
 
 ### Is there a module in the extension repository?
 
-Not yet, planned
+Yes - [[composer](https://contao.org/en/extension-list/view/composer.en.html)]
 
 ### Are there any planned objectives?
 
@@ -47,7 +47,7 @@ example composer.json
     "require": {
         "php": ">=5.2",
         "contao": "2.11.*",
-        "contao-community-alliance/composer-installer": "*"
+        "contao-community-alliance/composer-plugin": "*"
     },
     "autoload": {
         "classmap": ["src/"]
