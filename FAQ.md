@@ -12,7 +12,7 @@ ln -s ../../composer/vendor/contao-community-alliance/composer/src/system/module
 
 ### Is there a module in the extension repository?
 
-Yes - [[composer](https://contao.org/en/extension-list/view/composer.en.html)]
+Yes » [[composer](https://contao.org/en/extension-list/view/composer.en.html)]
 
 ### Are there any planned objectives?
 
@@ -20,9 +20,9 @@ Yes - [[composer](https://contao.org/en/extension-list/view/composer.en.html)]
 
 ### I am a developer and like to share my module over composer, what i need to do?
 
-* You need a vsc (git,svn,hg) repository available over the internet ([github](https://github.com) prefered, hook to [packagist](https://packagist.org))
-* You to add a composer.json in the root of your module repository
-* You need a [packagist](https://packagist.org/) account
+- You need a vsc (git,svn,hg) repository available over the internet ([github](https://github.com) prefered, hook to [packagist](https://packagist.org))
+- You need to add a composer.json in the root of your module repository
+- You need a [packagist](https://packagist.org/) account
 
 1. Prepare your composer.json and add it to your vcs root ([composer schema definitions](http://getcomposer.org/doc/04-schema.md)), example at the bottom, contao specific values are under extras contao
 2. Submit package at [packagist](https://packagist.org/packages/submit)
@@ -64,8 +64,10 @@ example composer.json
 
 ### I get the following error message, while trying to install packages:
 
-#### Failed to clone http://github.com/ContaoCommunityAlliance/Composer.git via git, https and http protocols, aborting
-
+````
+Failed to clone http://github.com/ContaoCommunityAlliance/Composer.git via git, https and http protocols, aborting
+```
+Try:
 ```
 cd /path/to/my/project/documentroot
 cd composer/vendor/contao-community-alliance/composer
