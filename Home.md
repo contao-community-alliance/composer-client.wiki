@@ -10,8 +10,9 @@
 
 
 ## Pages
-* [Objectives](https://github.com/ContaoCommunityAlliance/Composer/wiki/Objectives)
-* [FAQ](https://github.com/ContaoCommunityAlliance/Composer/wiki/FAQ)
+* [Objectives](https://github.com/contao-community-alliance/composer-client/Objectives)
+* [FAQ](https://github.com/contao-community-alliance/composer-client/wiki/FAQ)
+* [Switch back](https://github.com/contao-community-alliance/composer-client/wiki/Switch-back)
 
 
 ## Meeting summaries
