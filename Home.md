@@ -1,13 +1,7 @@
 ## Management
 
 ### Project management
-* [@dominikzogg](https://github.com/dominikzogg) (coordination, communcation, **primary person for questions**)
-
-### Techinal management
-* [@tristanlins](https://github.com/tristanlins) (technical lead, coordinate and delegate development)
-
-### Repository management
-
+* [@discordier](https://github.com/discordier) (coordination only, **questions please into the issue tracker**)
 
 ## Pages
 * [Objectives](https://github.com/contao-community-alliance/composer-client/Objectives)
