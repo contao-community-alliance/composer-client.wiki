@@ -7,6 +7,7 @@
 * [Objectives](https://github.com/contao-community-alliance/composer-client/Objectives)
 * [FAQ](https://github.com/contao-community-alliance/composer-client/wiki/FAQ)
 * [Switch back](https://github.com/contao-community-alliance/composer-client/wiki/Switch-back)
+* [Execution modes](https://github.com/contao-community-alliance/composer-client/wiki/Execution-modes)
 
 
 ## Meeting summaries
