@@ -22,7 +22,7 @@ When enabling this mode, you are presented with a new option: __PHP Path/Command
 ```
 This means that the composer-client tries to execute the globally available `php` executable, in the working directory `/usr/bin/env` and it tries to override the `memory_limit` and `max_execution_time` settings via command parameters.
 
-You may need to customize these values depending on your hosting environment. For instance, the globally available `php` executable might be an older version and thus you need to find out where a more appropriate version (for PHP 5.6 or 7.0 for example) is available. In a shared hosting environment, you will probably have to contact the support of your hoster for that.
+You may need to customize these values depending on your hosting environment. For instance, the globally available `php` executable (if at all available in the first place) might be an older version and thus you need to find out where a more appropriate version (for PHP 5.6 or 7.0 for example) is available. In a shared hosting environment, you will probably have to contact the support of your hoster for that.
 
 Also the default setting imposes a `memory_limit` of `1G`. Nowadays composer operations (more precisely the dependency resolving part) are known to exceed that. So you could set it to `2G` or `3G` or remove ` -d memory_limit=1G` altogether.
 
