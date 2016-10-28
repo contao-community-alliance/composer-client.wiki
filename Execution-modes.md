@@ -12,7 +12,7 @@ In this mode the composer operation is spawned as its own process within the web
 
 The detached mode is what you should aim for. In this mode the composer operation is spawned as a completely independent process (at least under Linux). When doing a package update, the composer-client spawns this process and refreshes the output that the composer operation produces in in one second intervals.
 
-In this mode, the composer operation directly uses the PHP command line interface and thus there usually will be no `memory_limit` and no `max_execution_time`. However, certain hosters may still impose limits in the command line interface environment of PHP.
+In this mode, the composer operation directly uses the PHP command line interface and thus there usually will be no `memory_limit` and no `max_execution_time`. However, certain hosters may still impose limits for the command line interface environment of PHP.
 
 ### Customizing the PHP command
 
