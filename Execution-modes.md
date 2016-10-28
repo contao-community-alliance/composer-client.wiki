@@ -47,6 +47,18 @@ and replace `5.6.26` with the exact (or at least minor version) of your web serv
 
 ### Compatibility with hosters
 
+### ALL-INKL.COM
+
+The PHP executables for all available versions are located in `/usr/bin`. For PHP 5.6 for example, you can use
+```
+/usr/bin/php56
+```
+as the __PHP Path/Command__. Lower versions are also available, but will soon be removed. Also available is
+```
+/usr/bin/php70
+```
+for example.
+
 #### easyname.at
 
 Unfortunately the detached mode cannot be used here, since easyname has disabled vital functions like `posix_kill` (see [this thread](https://community.contao.org/de/showthread.php?62008-Erfahrungsbericht-easyname-at) for more information). The composer-client will therefore revert to the `inline` mode. However, easyname offers SSH access, so you can still do composer updates manually.
