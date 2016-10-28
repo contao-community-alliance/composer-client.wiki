@@ -1,0 +1,52 @@
+This page describes the different execution modes for composer operations within the composer-client, especially the `detached` mode. The mode can be changed in the Contao back end under _System_ » _Settings_ » _Composer settings_ » __Execution mode__.
+
+## In the HTTP request (`inline`)
+
+This is the default mode. The composer operations are executed within the same process where your back end PHP script is executed. This means the composer operation is limited by the same PHP environment as the Contao installation itself. If the composer operation uses a lot of memory or takes a lot of time (depending on your requirements) you may run into your respective `memory_limit` or `max_execution_time` resulting in a failed composer operation and possibly a broken website afterwards.
+
+## As a sub process of the web server process (`process`)
+
+In this mode the composer operation is spawned as its own process within the web server's PHP process. The same `memory_limit` and `max_execution_time` still applies, though the available time and memory may have improved a little bit.
+
+## as standalone process (`detached`)
+
+The detached mode is what you should aim for. In this mode the composer operation is spawned as a completely independent process (at least under Linux). When doing a package update, the composer-client spawns this process and refreshes the output that the composer operation produces in in one second intervals.
+
+In this mode, the composer operation directly uses the PHP command line interface and thus there usually will be no `memory_limit` and no `max_execution_time`. However, certain hosters may still impose limits in the command line interface environment of PHP.
+
+### Customizing the PHP command
+
+When enabling this mode, you are presented with a new option: __PHP Path/Command__. The default value is
+```
+/usr/bin/env php -d memory_limit=1G -d max_execution_time=900
+```
+This means that the composer-client tries to execute the globally available `php` executable, in the working directory `/usr/bin/env` and it tries to override the `memory_limit` and `max_execution_time` settings via command parameters.
+
+You may need to customize these values depending on your hosting environment. For instance, the globally available `php` executable might be an older version and thus you need to find out where a more appropriate version (for PHP 5.6 or 7.0 for example) is available. In a shared hosting environment, you will probably have to contact the support of your hoster for that.
+
+Also the default setting imposes a `memory_limit` of `1G`. Nowadays composer operations (more precisely the dependency resolving part) are known to exceed that. So you could set it to `2G` or `3G` or remove ` -d memory_limit=1G` altogether.
+
+### Defining the platform
+
+Since the PHP executable of the detached mode might be a different version than that of your web server, it is recommended to define the desired platform in your `/composer/composer.json`. To do that, simply add,
+```
+"platform": {
+    "php": "5.6.26"
+}
+```
+and replace `5.6.26` with the exact (or at least minor version) of your web server's PHP version. The end of your `/composer/composer.json` might then look like this:
+```
+{
+    …
+    "repositories": …,
+    "platform": {
+        "php": "5.6.26"
+    }
+}
+```
+
+### Compatibility with hosters
+
+#### easyname.at
+
+Unfortunately the detached mode cannot be used here, since easyname has disabled vital functions like `posix_kill` (see [this thread](https://community.contao.org/de/showthread.php?62008-Erfahrungsbericht-easyname-at) for more information). The composer-client will therefore revert to the `inline` mode. However, easyname offers SSH access, so you can do `php composer.phar update` manually.
