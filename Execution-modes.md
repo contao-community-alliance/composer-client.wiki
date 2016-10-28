@@ -4,11 +4,11 @@ This page describes the different execution modes for composer operations within
 
 This is the default mode. The composer operations are executed within the same process where your back end PHP script is executed. This means the composer operation is limited by the same PHP environment as the Contao installation itself. If the composer operation uses a lot of memory or takes a lot of time (depending on your requirements) you may run into your respective `memory_limit` or `max_execution_time` resulting in a failed composer operation and possibly a broken website afterwards.
 
-## As a sub process of the web server process (`process`)
+## As sub process of the web server process (`process`)
 
 In this mode the composer operation is spawned as its own process within the web server's PHP process. The same `memory_limit` and `max_execution_time` still applies, though the available time and memory may have improved a little bit.
 
-## as standalone process (`detached`)
+## As standalone process (`detached`)
 
 The detached mode is what you should aim for. In this mode the composer operation is spawned as a completely independent process (at least under Linux). When doing a package update, the composer-client spawns this process and refreshes the output that the composer operation produces in in one second intervals.
 
