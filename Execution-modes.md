@@ -47,7 +47,7 @@ and replace `5.6.26` with the exact (or at least minor version) of your web serv
 
 ### Compatibility with hosters
 
-### ALL-INKL.COM
+#### ALL-INKL.COM
 
 The PHP executables for all available versions are located in `/usr/bin` where `/usr/bin/php` seems to default to the lowest PHP version available. For PHP 5.6 for example, you can use
 ```
