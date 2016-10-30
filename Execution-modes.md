@@ -59,6 +59,17 @@ as the __PHP Path/Command__. Lower versions are also available, but will soon be
 ```
 for example.
 
+#### domainfactory
+
+You can use
+```
+php5.6.12-cli
+```
+as the __PHP Path/Command__. However, reports suggest that even then a dynamic `memory_limit` might apply (see [here](https://community.contao.org/de/showthread.php?63758-Fatal-error-Out-of-memory&p=420785&viewfull=1#post420785) for example). You can still perform the composer update manually via SSH though, using the same PHP executable, e.g.
+```
+php5.6.12-cli composer.phar update
+```
+
 #### easyname.at
 
 Unfortunately the detached mode cannot be used here, since easyname has disabled vital functions like `posix_kill` (see [this thread](https://community.contao.org/de/showthread.php?62008-Erfahrungsbericht-easyname-at) for more information). The composer-client will therefore revert to the `inline` mode. However, easyname offers SSH access, so you can still do composer updates manually.
