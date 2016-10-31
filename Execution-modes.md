@@ -47,16 +47,6 @@ and replace `5.6.26` with the exact (or at least minor version) of your web serv
 
 ### Compatibility with hosters
 
-#### 1&1
-
-The PHP command line interface executables might be located here:
-```
-/usr/bin/php5.5-cli
-/usr/bin/php5.6-cli
-/usr/bin/php7.0-cli
-```
-However, a dynamic `memory_limit` still seems to apply. Depending on your hosting package, you might be able to connect via SSH and do the composer update manually.
-
 #### ALL-INKL.COM
 
 The PHP executables for all available versions are located in `/usr/bin` where `/usr/bin/php` seems to default to the lowest PHP version available. For PHP 5.6 for example, you can use
