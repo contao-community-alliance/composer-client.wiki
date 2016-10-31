@@ -47,7 +47,7 @@ and replace `5.6.26` with the exact (or at least minor version) of your web serv
 
 ### Compatibility with hosters
 
-### 1&1
+#### 1&1
 
 The PHP executables might be located here:
 ```
