@@ -49,7 +49,7 @@ and replace `5.6.26` with the exact (or at least minor version) of your web serv
 
 #### 1&1
 
-The PHP executables might be located here:
+The PHP command line interface executables might be located here:
 ```
 /usr/bin/php5.5-cli
 /usr/bin/php5.6-cli
