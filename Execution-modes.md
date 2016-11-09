@@ -34,16 +34,7 @@ Since the PHP executable of the detached mode might be a different version than 
     "php": "5.6.26"
 }
 ```
-and replace `5.6.26` with the exact (or at least minor version) of your web server's PHP version. Your `/composer/composer.json` might then look like this (shortened):
-```
-{
-    …
-    "repositories": …,
-    "platform": {
-        "php": "5.6.26"
-    }
-}
-```
+to the `"config"` part and replace `5.6.26` with the exact (or at least minor version) of your web server's PHP version.
 
 ### Compatibility with hosters
 
