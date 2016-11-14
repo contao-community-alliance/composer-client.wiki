@@ -16,7 +16,7 @@ In this mode, the composer operation directly uses the PHP command line interfac
 
 ### Customizing the PHP command
 
-When enabling this mode, you are presented with a new option: __PHP Path/Command__. The default value is
+When enabling the detached mode, you are presented with a new option: __PHP Path/Command__. The default value is
 ```
 /usr/bin/env php -d memory_limit=1G -d max_execution_time=900
 ```
