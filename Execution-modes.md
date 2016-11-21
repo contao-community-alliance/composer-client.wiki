@@ -24,7 +24,7 @@ This means that the composer-client tries to obtain the globally available `php`
 
 You may need to customize these values depending on your hosting environment. For instance, the globally available `php` executable (if at all available in the first place) might be an older version and thus you need to find out where a more appropriate version (for PHP 5.6 or 7.0 for example) is available. In a shared hosting environment, you will probably have to contact the support of your hoster for that.
 
-Also the default setting imposes a `memory_limit` of `1G`. Nowadays composer operations (more precisely the dependency resolving part) are known to exceed that. So you could set it to `2G` or `3G` or remove ` -d memory_limit=1G` altogether.
+Also the default setting imposes a `memory_limit` of `1G`. Nowadays composer operations (more precisely the dependency resolving part) are known to exceed that. So you could set it to `2G` or `3G` or remove ` -d memory_limit=1G` altogether. If you remove the `memory_limit` and `max_execution_time` parameters, the default limits will apply - these limits can be infinite or something else.
 
 ### Defining the platform
 
