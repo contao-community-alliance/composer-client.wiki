@@ -28,7 +28,7 @@ Also the default setting imposes a `memory_limit` of `1G`. Nowadays composer ope
 
 ### Defining the platform
 
-Since the PHP executable of the detached mode might be a different version than that of your web server, it is recommended to define the desired platform in your `/composer/composer.json`. To do that, simply add,
+Since the PHP executable of the detached mode might be a different version than that of your web server, it is recommended to define the desired platform in your `/composer/composer.json`. To do that, simply add:
 ```
 "platform": {
     "php": "5.6.26"
