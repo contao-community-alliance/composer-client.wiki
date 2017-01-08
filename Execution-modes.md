@@ -42,7 +42,7 @@ to the `"config"` part and replace `5.6.26` with the exact (or at least minor ve
 
 Some packages offer shell access, however reports suggest that even via the shell a fairly low, dynamic `memory_limit` is applied.
 
-A PHP command line interfaces might be available at these locations:
+PHP command line interfaces might be available at these locations:
 ```
 /usr/bin/php5.5-cli
 /usr/bin/php5.6-cli
