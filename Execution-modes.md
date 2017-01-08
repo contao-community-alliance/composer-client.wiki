@@ -42,6 +42,14 @@ to the `"config"` part and replace `5.6.26` with the exact (or at least minor ve
 
 Some packages offer shell access, however reports suggest that even via the shell a fairly low, dynamic `memory_limit` is applied.
 
+A PHP command line interfaces might be available at these locations:
+```
+/usr/bin/php5.5-cli
+/usr/bin/php5.6-cli
+/usr/bin/php7.0-cli
+```
+However, a dynamic memory_limit may still apply. Depending on your hosting package, you might be able to connect via SSH and do the composer update manually.
+
 #### ALL-INKL.COM
 
 The PHP executables for all available versions are located in `/usr/bin` where `/usr/bin/php` seems to default to the lowest PHP version available. For PHP 5.6 for example, you can use
