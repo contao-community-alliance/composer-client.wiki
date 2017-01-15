@@ -83,3 +83,11 @@ Paths to the PHP executables can be taken from [www.hosteurope.de/faq/webhosting
 ```
 /usr/bin/php5.6
 ```
+
+#### Strato
+
+As mentioned on [this Strato FAQ page](https://www.strato.de/faq/article/3/Wie-lauten-die-Pfade-in-Ihrem-System.html), the php executable path is `/usr/bin/php`.
+Set the `composerPhpPath` in the system settings to
+```
+/usr/bin/php -d memory_limit=-1 -d max_execution_time=900
+```
