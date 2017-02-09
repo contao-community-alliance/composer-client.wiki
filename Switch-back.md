@@ -6,7 +6,7 @@ The information given [here](http://de.contaowiki.org/Composer/Client#Deinstalla
 1. remove all modules and assets from installed extensions (see below)
 2. go to _System » Settings » Inactive extensions_, check _[!composer]_ and uncheck _[repository]_
 3. reinstall all needed extensions via the extension repository
-4. once you are sure that everything is working as expected, you can delete the folder `/composer` and `/system/modules/!composer`
+4. once you are sure that everything is working as expected, you can delete the folders `/composer` and `/system/modules/!composer`
 
 ###How to remove all installed modules and assets (and why?)
 
