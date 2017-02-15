@@ -68,10 +68,11 @@ You can use
 ```
 php5.6.12-cli
 ```
-as the __PHP Path/Command__. However, reports suggest that even then a dynamic `memory_limit` might apply (see [here](https://community.contao.org/de/showthread.php?63758-Fatal-error-Out-of-memory&p=420785&viewfull=1#post420785) for example). You can still perform the composer update manually via SSH though, using the same PHP executable, e.g.
+for example as the __PHP Path/Command__. However, reports suggest that even then a dynamic `memory_limit` might apply (see [here](https://community.contao.org/de/showthread.php?63758-Fatal-error-Out-of-memory&p=420785&viewfull=1#post420785) for example). You can still perform the composer update manually directly via SSH though, using the same PHP executable, e.g.
 ```
 php5.6.12-cli composer.phar update
 ```
+In this case no `memory_limit` will apply.
 
 #### easyname.at
 
