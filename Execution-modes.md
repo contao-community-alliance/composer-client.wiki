@@ -40,13 +40,11 @@ to the `"config"` part and replace `5.6.26` with the exact (or at least minor ve
 
 #### 1&1
 
-Some packages offer shell access, however reports suggest that even via the shell a fairly low, dynamic `memory_limit` is applied.
+Some packages offer shell access, however reports suggest that even via the shell a fairly low, dynamic `memory_limit` is applied. As to read in [https://community.1und1.de/php-composer-bei-1und1-verwenden/](https://community.1und1.de/php-composer-bei-1und1-verwenden/) and [https://community.1und1.de/php-7/#comment-154894](https://community.1und1.de/php-7/#comment-154894) on the shell only PHP5.5-CLI is available.
 
-PHP command line interfaces might be available at these locations:
+PHP command line interfaces is available at this location:
 ```
 /usr/bin/php5.5-cli
-/usr/bin/php5.6-cli
-/usr/bin/php7.0-cli
 ```
 However, a dynamic memory_limit may still apply. Depending on your hosting package, you might be able to connect via SSH and do the composer update manually.
 
