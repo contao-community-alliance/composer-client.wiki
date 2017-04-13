@@ -97,9 +97,11 @@ Paths to the PHP executables can be taken from [https://www.netcup-wiki.de/wiki/
 Set the `composerPhpPath` in the system settings to
 ```
 /usr/local/php56/bin/php
+```
 
 #### Mittwald
 
 Set the `composerPhpPath` in the system settings to
 ```
 usr/local/bin/php_cli
+```
