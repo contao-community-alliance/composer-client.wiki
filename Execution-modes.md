@@ -82,7 +82,7 @@ Unfortunately the detached mode cannot be used here, since easyname has disabled
 
 Paths to the PHP executables can be taken from [www.hosteurope.de/faq/webhosting/skripte/skript-pfadangaben/](https://www.hosteurope.de/faq/webhosting/skripte/skript-pfadangaben/). Example for the PHP path:
 ```
-/usr/bin/php5.6
+/usr/bin/php7.0
 ```
 
 #### Strato
