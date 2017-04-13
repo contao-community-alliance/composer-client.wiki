@@ -92,3 +92,10 @@ Set the `composerPhpPath` in the system settings to
 ```
 /usr/bin/php -d memory_limit=-1 -d max_execution_time=900
 ```
+
+#### NETCUP
+
+Paths to the PHP executables can be taken from [https://www.netcup-wiki.de/wiki/Shell_verschiedene_PHP-Versionen](https://www.netcup-wiki.de/wiki/Shell_verschiedene_PHP-Versionen). Attention, PHP 5.3 is set on the shell by default.
+Set the `composerPhpPath` in the system settings to
+```
+/usr/local/php56/bin/php
