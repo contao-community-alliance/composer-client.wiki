@@ -87,7 +87,7 @@ Paths to the PHP executables can be taken from [www.hosteurope.de/faq/webhosting
 
 Set the `composerPhpPath` in the system settings to
 ```
-usr/local/bin/php_cli
+/usr/local/bin/php_cli
 ```
 
 #### netcup
