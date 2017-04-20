@@ -105,3 +105,12 @@ Set the `composerPhpPath` in the system settings to
 ```
 /usr/bin/php -d memory_limit=-1 -d max_execution_time=900
 ```
+
+### webgo
+
+Paths to the PHP CLI can be found here:
+```
+/usr/bin/php55
+…
+/usr/bin/php71
+```
