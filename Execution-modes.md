@@ -80,7 +80,7 @@ Unfortunately the detached mode cannot be used here, since easyname has disabled
 
 ##### Level 4
 
-`/usr/bin/php` (aktuelle), sonst z.B. `/usr/bin/php56`
+`/usr/bin/php` (newest), otherwise `/usr/bin/php56` for example.
 
 #### Host Europe
 
