@@ -76,6 +76,12 @@ In this case no `memory_limit` will apply.
 
 Unfortunately the detached mode cannot be used here, since easyname has disabled vital functions like `posix_kill` (see [this thread](https://community.contao.org/de/showthread.php?62008-Erfahrungsbericht-easyname-at) for more information). The composer-client will therefore revert to the `inline` mode. However, easyname offers SSH access, so you can still do composer updates manually.
 
+#### Hetzner
+
+##### Level 4
+
+/`usr/bin/php` (aktuelle), sonst z.B. `/usr/bin/php56`
+
 #### Host Europe
 
 Paths to the PHP executables can be taken from [www.hosteurope.de/faq/webhosting/skripte/skript-pfadangaben/](https://www.hosteurope.de/faq/webhosting/skripte/skript-pfadangaben/). Example for the PHP path:
