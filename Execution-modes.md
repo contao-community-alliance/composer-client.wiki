@@ -80,13 +80,20 @@ Unfortunately the detached mode cannot be used here, since easyname has disabled
 
 ##### Level 4
 
-/`usr/bin/php` (aktuelle), sonst z.B. `/usr/bin/php56`
+`/usr/bin/php` (aktuelle), sonst z.B. `/usr/bin/php56`
 
 #### Host Europe
 
 Paths to the PHP executables can be taken from [www.hosteurope.de/faq/webhosting/skripte/skript-pfadangaben/](https://www.hosteurope.de/faq/webhosting/skripte/skript-pfadangaben/). Example for the PHP path:
 ```
 /usr/bin/php7.0
+```
+
+#### Hostingwerk
+
+```
+/usr/bin/php-5.6
+/usr/bin/php-7.6
 ```
 
 #### Mittwald
