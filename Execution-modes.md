@@ -56,7 +56,10 @@ PHP CLI binaries are available here:
 /usr/bin/php7.0
 /usr/bin/php7.1
 ```
-However, reports suggest that a low `memory_limit` of `128M` still applies.
+However, reports suggest that a low `memory_limit` of `128M` still applies and you need to override it manually, e.g.:
+```
+/usr/bin/php7.1 -d memory_limit=2G -d max_execution_time=900
+```
 
 
 #### ALL-INKL.COM
