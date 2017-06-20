@@ -48,6 +48,17 @@ PHP command line interfaces is available at this location:
 ```
 However, a dynamic memory_limit may still apply. Depending on your hosting package, you might be able to connect via SSH and do the composer update manually.
 
+#### AlfaHosting
+
+PHP CLI binaries are available here:
+```
+/usr/bin/php5.6
+/usr/bin/php7.0
+/usr/bin/php7.1
+```
+However, reports suggest that a low `memory_limit` of `128M` still applies.
+
+
 #### ALL-INKL.COM
 
 The PHP executables for all available versions are located in `/usr/bin` where `/usr/bin/php` seems to default to the lowest PHP version available. For PHP 5.6 for example, you can use
