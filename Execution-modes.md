@@ -110,7 +110,11 @@ Paths to the PHP executables can be taken from [www.hosteurope.de/faq/webhosting
 
 ```
 /usr/bin/php-5.6
-/usr/bin/php-7.6
+/usr/bin/php-7.1
+```
+Reports suggest it is advisable to use the following parameters:
+```
+/usr/bin/php-7.1 -d memory_limit=-1 -d max_execution_time=900
 ```
 
 #### Mittwald
