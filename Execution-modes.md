@@ -148,3 +148,7 @@ Paths to the PHP CLI can be found here:
 …
 /usr/bin/php71
 ```
+
+#### World4You
+
+PHP path: `/usr/bin/php{major}`
