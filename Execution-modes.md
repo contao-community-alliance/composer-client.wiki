@@ -45,7 +45,7 @@ Some packages offer shell access, however reports suggest that even via the shel
 PHP command line interfaces are available at this location:
 ```
 /usr/bin/php5.5-cli
-/usr/bin/php7.0-cli
+/usr/bin/php7.1-cli
 ```
 However, a dynamic memory_limit may still apply. Depending on your hosting package, you might be able to connect via SSH and do the composer update manually.
 
