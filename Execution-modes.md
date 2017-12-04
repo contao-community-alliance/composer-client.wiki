@@ -115,6 +115,10 @@ Reports suggest it is advisable to use the following parameters:
 /usr/bin/php-7.1 -d memory_limit=-1 -d max_execution_time=900
 ```
 
+#### Hostpoint
+
+PHP path: `/usr/local/php{major}{minor}/bin/php`
+
 #### Mittwald
 
 Set the `composerPhpPath` in the system settings to
