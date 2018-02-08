@@ -146,9 +146,7 @@ Set the `composerPhpPath` in the system settings to
 
 Paths to the PHP CLI can be found here:
 ```
-/usr/bin/php55
-…
-/usr/bin/php71
+/usr/bin/php{major}.{minor}
 ```
 
 #### World4You
