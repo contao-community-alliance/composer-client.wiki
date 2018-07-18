@@ -136,10 +136,9 @@ Set the `composerPhpPath` in the system settings to
 
 #### Strato
 
-As mentioned on [this Strato FAQ page](https://www.strato.de/faq/article/3/Wie-lauten-die-Pfade-in-Ihrem-System.html), the php executable path is `/usr/bin/php`.
-Set the `composerPhpPath` in the system settings to
+Paths to the PHP CLI can be found here:
 ```
-/usr/bin/php -d memory_limit=-1 -d max_execution_time=900
+/opt/RZphp{major}{minor}/bin/php-cli
 ```
 
 #### webgo
